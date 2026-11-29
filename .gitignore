@@ -1,0 +1,17 @@
+# 私人数据和模型：永远不要提交
+/raw/
+/data/
+/judge/
+/rerank/
+/rlaif/*/
+/chat_logs/
+/models/
+*.jsonl
+*.npy
+*.safetensors
+*.gguf
+*.pt
+.env*
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/
